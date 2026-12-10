@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>القانون البحريني لـ Claude · Bahrain Law for Claude</title>
+<meta name="description" content="مكتبة مفتوحة لنصوص التشريعات البحرينية باللغة العربية، ونماذج أوراق قانونية، ومهارة تجعل Claude يقتبس المادة حرفياً من القانون البحريني فقط.">
+<meta name="theme-color" content="#0f2444">
+<meta property="og:title" content="القانون البحريني لـ Claude">
+<meta property="og:description" content="التشريعات البحرينية ونماذج قانونية ومهارة Claude تقتبس المادة حرفياً.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-900:#0b1b35; --navy-800:#0f2444; --navy-700:#1c355d; --blue-600:#11489f;
+    --gold:#bcaf78; --gold-soft:#e9e3cb; --ink:#14213a; --muted:#5d6a80; --line:#e3e7ee;
+    --bg:#f6f7fa; --card:#ffffff; --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  .ltr{direction:ltr;unicode-bidi:isolate}
+
+  /* ---------- top bar ---------- */
+  .bar{position:absolute;inset:0 0 auto 0;z-index:3}
+  .bar .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:600;font-size:.98rem}
+  .mark{width:30px;height:30px;border-radius:8px;border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-weight:700;font-size:.95rem}
+  .bar nav a{color:#dfe6f3;text-decoration:none;font-size:.92rem;margin-inline-start:18px}
+  .bar nav a:hover{color:#fff}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;color:#fff;overflow:hidden;
+    background:
+      radial-gradient(1200px 500px at 85% -10%, rgba(17,72,159,.55), transparent 60%),
+      linear-gradient(160deg, var(--blue-600) 0%, var(--navy-700) 45%, var(--navy-900) 100%);
+    padding:118px 0 96px}
+  .hero::before{content:"";position:absolute;inset:0;opacity:.09;pointer-events:none;
+    background-image:
+      linear-gradient(rgba(255,255,255,.9) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.9) 1px, transparent 1px);
+    background-size:48px 48px;
+    -webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 85%);mask-image:linear-gradient(180deg,#000 0%,transparent 85%)}
+  .hero .wrap{position:relative;z-index:1}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;color:var(--gold-soft);letter-spacing:.2px;
+    border:1px solid rgba(188,175,120,.45);border-radius:999px;padding:4px 14px;margin-bottom:22px}
+  .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--gold);display:inline-block}
+  h1{font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.25;margin:0 0 14px;font-weight:700;letter-spacing:-.3px}
+  h1 em{font-style:normal;color:var(--gold)}
+  .lead{font-size:clamp(1.02rem,2.2vw,1.2rem);color:#d9e2f1;max-width:640px;margin:0 0 8px}
+  .lead.ltr{color:#a9b8d3;font-size:.98rem;text-align:right}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;
+    text-decoration:none;font-weight:600;font-size:1rem;transition:transform .15s ease, background .15s ease, border-color .15s ease}
+  .btn:active{transform:translateY(1px)}
+  .btn-gold{background:var(--gold);color:var(--navy-900)}
+  .btn-gold:hover{background:#cbbf8b}
+  .btn-line{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+  .btn-line:hover{border-color:#fff}
+  .btn svg{width:18px;height:18px}
+
+  /* ---------- stats ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;margin-top:-44px;position:relative;z-index:2;box-shadow:0 18px 40px -22px rgba(11,27,53,.35)}
+  .stat{background:var(--card);padding:20px 18px;text-align:center}
+  .stat b{display:block;font-size:clamp(1.5rem,3.6vw,2rem);color:var(--navy-700);line-height:1.2;font-weight:700}
+  .stat span{font-size:.88rem;color:var(--muted)}
+
+  /* ---------- sections ---------- */
+  section{padding:64px 0 0}
+  .head{margin-bottom:22px}
+  .kicker{font-size:.82rem;color:var(--blue-600);font-weight:600;letter-spacing:.3px}
+  h2{font-size:clamp(1.4rem,3vw,1.8rem);margin:2px 0 6px;line-height:1.35}
+  .head p{margin:0;color:var(--muted);max-width:640px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:10px}
+  .card h3{margin:0;font-size:1.08rem}
+  .card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
+  .icon{width:40px;height:40px;border-radius:10px;background:#eef2f9;color:var(--blue-600);display:grid;place-items:center}
+  .icon svg{width:20px;height:20px}
+  .card .btn{align-self:flex-start;min-height:44px;padding:0 18px;font-size:.95rem}
+  .btn-navy{background:var(--navy-700);color:#fff}
+  .btn-navy:hover{background:var(--navy-800)}
+  .btn-ghost{border:1.5px solid var(--line);color:var(--navy-700)}
+  .btn-ghost:hover{border-color:var(--navy-700)}
+
+  /* contents list */
+  .list{display:grid;grid-template-columns:repeat(2,1fr);gap:0 28px;margin:0;padding:0;list-style:none}
+  .list li{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .list li b{display:block;font-weight:600}
+  .list li span{color:var(--muted);font-size:.93rem}
+  .dot{flex:none;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-top:11px}
+
+  /* steps */
+  .steps{counter-reset:s;display:grid;gap:12px;margin:0;padding:0;list-style:none}
+  .steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start}
+  .steps li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:var(--navy-700);color:#fff;
+    display:grid;place-items:center;font-size:.85rem;font-weight:600;margin-top:2px}
+  code,pre{font-family:ui-monospace,Consolas,"Courier New",monospace;direction:ltr;unicode-bidi:isolate}
+  code{background:#eef2f9;color:var(--navy-700);padding:1px 6px;border-radius:6px;font-size:.88em}
+  pre{background:var(--navy-900);color:#e6ecf7;padding:14px 16px;border-radius:12px;overflow-x:auto;text-align:left;font-size:.86rem;margin:4px 0 0;line-height:1.6}
+  pre .c{color:#8fa3c4}
+
+  /* principle band */
+  .band{background:var(--navy-800);color:#fff;border-radius:var(--radius);padding:30px;display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center}
+  .band h2{color:#fff;margin-top:0}
+  .band p{color:#c9d4e8;margin:0}
+  .rules{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .rules li{display:flex;gap:10px;align-items:flex-start;color:#e4eaf5;font-size:.96rem}
+  .rules svg{flex:none;width:18px;height:18px;color:var(--gold);margin-top:5px}
+
+  .notice{border:1px solid var(--line);border-inline-start:4px solid var(--gold);background:var(--card);border-radius:12px;padding:18px 20px;color:var(--muted);font-size:.93rem}
+  .notice p{margin:0 0 6px}
+  .notice b{color:var(--ink)}
+
+  footer{margin-top:64px;background:var(--navy-900);color:#9fb0cc;font-size:.9rem;padding:34px 0 calc(34px + env(safe-area-inset-bottom))}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between}
+  footer strong{color:#fff;font-weight:600}
+  footer .gold{color:var(--gold)}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:860px){
+    .grid{grid-template-columns:1fr 1fr}
+    .band{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .bar nav{display:none}
+    .hero{padding:96px 0 84px}
+    .cta .btn{flex:1 1 100%}
+    .stats{grid-template-columns:1fr 1fr}
+    .grid,.list{grid-template-columns:1fr}
+    section{padding-top:48px}
+    .card{padding:18px}
+    .card .btn{align-self:stretch}
+    .band{padding:22px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="bar"><div class="wrap">
+    <a class="brand" href="#"><span class="mark">ق</span>القانون البحريني لـ Claude</a>
+    <nav><a href="#download">التحميل</a><a href="#contents">المحتويات</a><a href="#how">الاستخدام</a><a href="https://github.com/SaeedSerwan/bahrain-law-for-claude">GitHub</a></nav>
+  </div></div>
+  <div class="wrap">
+    <span class="eyebrow"><i></i>مكتبة مفتوحة · مملكة البحرين</span>
+    <h1>القانون البحريني لـ Claude،<br><em>بالنص لا بالذاكرة.</em></h1>
+    <p class="lead">نصوص التشريعات البحرينية باللغة العربية، ونماذج أوراق قانونية، ومهارة تُلزم Claude بالبحث عن المادة واقتباسها حرفياً من القانون البحريني وحده.</p>
+    <p class="lead ltr">Bahraini legislation in Arabic, legal templates, and a Claude skill that quotes the exact article, from Bahraini law only.</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="downloads/bahrain-law-skill.zip">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
+        تحميل المهارة</a>
+      <a class="btn btn-line" href="https://github.com/SaeedSerwan/bahrain-law-for-claude">المستودع على GitHub</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="stats" aria-label="إحصاءات">
+    <div class="stat"><b>1,801</b><span>قانون ومرسوم بقانون</span></div>
+    <div class="stat"><b>1,639</b><span>بنص عربي قابل للبحث</span></div>
+    <div class="stat"><b>38</b><span>استمارة ودليل رسمي</span></div>
+    <div class="stat"><b>5</b><span>نماذج أوراق قانونية</span></div>
+  </div>
+
+  <section id="download">
+    <div class="head"><div class="kicker">التحميل</div><h2>اختر ما يناسبك</h2><p>كل الملفات مجانية ومنظّمة، ويُحدَّث المستودع عند صدور تشريعات جديدة.</p></div>
+    <div class="grid">
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7l9 5 9-5-9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></div>
+        <h3>مهارة Claude</h3>
+        <p>ملف واحد يُرفع إلى Claude: التعليمات، وأداة البحث، ونصوص القوانين، والدستور، والنماذج.</p>
+        <a class="btn btn-navy" href="downloads/bahrain-law-skill.zip">تحميل ‎(zip)</a>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M8 7h7M8 11h7"/></svg></div>
+        <h3>المكتبة كاملة</h3>
+        <p>القوانين، والدستور، والاستمارات الرسمية لوزارة العدل والهيئة العامة للتأمين الاجتماعي، ونماذج Word.</p>
+        <a class="btn btn-navy" href="https://github.com/SaeedSerwan/bahrain-law-for-claude/archive/refs/heads/main.zip">تحميل الكل ‎(zip)</a>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></div>
+        <h3>تصفّح المستودع</h3>
+        <p>اطّلع على الملفات، أو أبلغ عن خطأ في نص، أو اقترح نموذجاً جديداً.</p>
+        <a class="btn btn-ghost" href="https://github.com/SaeedSerwan/bahrain-law-for-claude">فتح GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contents">
+    <div class="head"><div class="kicker">المحتويات</div><h2>ماذا يتضمن؟</h2></div>
+    <ul class="list">
+      <li><i class="dot"></i><div><b>القوانين والمراسيم بقوانين</b><span>كل ما تنشره هيئة التشريع والرأي القانوني، مع العنوان ورقم الجريدة الرسمية والتاريخ والمصدر.</span></div></li>
+      <li><i class="dot"></i><div><b>الدستور والميثاق</b><span>دستور مملكة البحرين وتعديلاته، والمذكرة التفسيرية، وميثاق العمل الوطني.</span></div></li>
+      <li><i class="dot"></i><div><b>نماذج أوراق قانونية</b><span>لائحة دعوى، إنذار رسمي، عقد إيجار، عقد عمل، توكيل خاص — مبنية على نصوص المواد.</span></div></li>
+      <li><i class="dot"></i><div><b>استمارات رسمية</b><span>وزارة العدل والشئون الإسلامية والأوقاف، والهيئة العامة للتأمين الاجتماعي.</span></div></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="band">
+      <div>
+        <div class="kicker" style="color:var(--gold)">الدقة أولاً</div>
+        <h2>لماذا لا يخترع Claude المواد؟</h2>
+        <p>تعمل المهارة كأداة بحث في النصوص الرسمية؛ لا يُقتبس حكم إلا بعد العثور عليه.</p>
+      </div>
+      <ul class="rules">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>يبحث عن القانون والمادة قبل أي اقتباس، ويقتبس النص كما هو.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>يذكر نوع التشريع ورقمه وسنته ورقم المادة.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>يصرّح بعدم وجود نص إذا لم يجده، ولا يطبّق قانون دولة أخرى.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>ينبّه إلى التعديلات اللاحقة ويحيل إلى الجريدة الرسمية.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="head"><div class="kicker">الاستخدام</div><h2>ابدأ خلال دقيقة</h2></div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+      <div class="card">
+        <h3>Claude.ai أو Claude Desktop</h3>
+        <ol class="steps">
+          <li>حمّل ملف المهارة.</li>
+          <li>افتح الإعدادات ← Capabilities ← Skills.</li>
+          <li>ارفع الملف وفعّل المهارة، ثم اسأل بالعربية.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Claude Code</h3>
+        <p>انسخ المجلد <code>skills/bahrain-law</code> إلى <code>~/.claude/skills/</code></p>
+<pre><span class="c"># نص المادة 99 من قانون العمل</span>
+python scripts/lookup.py article K3612 99</pre>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="notice">
+      <p><b>تنبيه:</b> النص الرسمي الوحيد هو المنشور في الجريدة الرسمية. نُزّلت النصوص من موقع هيئة التشريع والرأي القانوني بتاريخ 11 ديسمبر 2026، فتحقق من التعديلات اللاحقة قبل الاعتماد على أي مادة.</p>
+      <p>هذا المشروع ليس استشارة قانونية، ويجب أن يراجع كل مخرَج محامٍ مرخّص في مملكة البحرين. المشروع مستقل ولا يتبع أي جهة حكومية أو أكاديمية.</p>
+      <p class="ltr" style="text-align:left;margin:0">Not legal advice. The Arabic text in the Official Gazette is the only authoritative text. Independent project.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong>إعداد: المهندس سعيد سيروان عبدالستار</strong><br>قُدِّم في محاضرة «المحاماة والذكاء الاصطناعي» – <span class="gold">جامعة الخليج</span>، 11 ديسمبر 2026</div>
+    <div>المصادر: lloc.gov.bh · moj.gov.bh · sio.gov.bh</div>
+  </div>
+</footer>
+</body>
+</html>
