@@ -20,6 +20,9 @@ An open library of **Bahraini legislation in Arabic**, official forms, Arabic le
 | `templates/` | Arabic Word templates: statement of claim, legal notice, lease, employment contract, special power of attorney. Each quotes the articles it is built on |
 | `forms/moj/` | Ministry of Justice forms and guides |
 | `forms/sio/` | Social Insurance Organisation application forms |
+| `forms/lmra/` | Labour Market Regulatory Authority: the official tripartite recruitment contract for domestic workers (Arabic and English) |
+| `forms/nihr/` | National Institution for Human Rights: complaint form with fillable fields |
+| `contracts/` | Real Bahrain employment-agreement specimens issued by the Embassy of India in Bahrain |
 | `docs/` | The download page (GitHub Pages) |
 
 ## What's included, and why it matters
@@ -31,9 +34,11 @@ An open library of **Bahraini legislation in Arabic**, official forms, Arabic le
 | **Constitution, memorandum, Charter** | Searchable text plus the official PDF editions. | The Constitution sits above every law; it matters for rights, the courts and constitutional challenges. |
 | **Skill rules** (`SKILL.md`) | Bahrain only; the Arabic text is authoritative; cite type, number, year and article; check amendments; say so when no text is found; brackets instead of invented facts; confidentiality reminder. | Having the laws is not enough: the rules make Claude use them the way a careful Bahraini lawyer would. |
 | **Templates** | Statement of claim, notice to pay, lease, employment contract, power of attorney, in Arabic, each quoting the articles it follows. | Lawyers need ready papers that meet the law's mandatory contents (e.g. art. 23 Procedure Law; arts. 19–20 Labour Law; art. 3 Leasing Law). |
-| **Official forms** | 10 Ministry of Justice forms and guides; 28 Social Insurance Organisation forms. | Where the government already provides a form, Claude should point to it, not invent one. |
+| **Official forms** | 11 Ministry of Justice forms and guides; 28 Social Insurance Organisation forms; the LMRA domestic-worker contract; the NIHR complaint form (fillable). 41 in all. | Where the government already provides a form, Claude fills that form instead of inventing one. |
+| **Real contracts** | 2 employment-agreement specimens published by the Embassy of India in Bahrain, plus the LMRA tripartite contract. | Contracts start from documents actually used in Bahrain. |
+| **Court awards** | 7 Bahraini labour rulings as reported in the press, 2021–2026: court, salary, service, amounts awarded, link (`skills/bahrain-law/data/precedents/`). | Lets Claude tell a client what courts have actually awarded, clearly labelled as press reports. |
 
-**Not yet included:** ministerial decisions and executive regulations, royal orders, Court of Cassation and Constitutional Court judgments, the LMRA employment contract form. Contributions welcome.
+**Not yet included:** ministerial decisions and executive regulations, royal orders, the full text of Court of Cassation and Constitutional Court judgments (only press reports of labour rulings are included). Contributions welcome.
 
 ## Use it
 
@@ -54,6 +59,6 @@ python skills/bahrain-law/scripts/lookup.py grep "مهلة الإخطار" --cod
 - **Not legal advice.** Every output must be reviewed by a lawyer licensed in Bahrain.
 - **Coverage:** laws and decree-laws, the Constitution and the Charter. Ministerial decisions, royal orders and court judgments are not included yet. Some older laws exist only as scans; `index.json` marks them and links to the scan.
 - **Copyright:** article 4 of Bahrain's Copyright Law (Law 22 of 2006, file `K2206`) excludes legislation, judicial decisions and official documents from copyright protection. The Commission's English translations are described by the Commission as unofficial, so they are **not** redistributed here; `index.json` links to them.
-- **Sources:** Legislation and Legal Opinion Commission (lloc.gov.bh), Ministry of Justice, Islamic Affairs and Waqf (moj.gov.bh), Social Insurance Organisation (sio.gov.bh). This project is independent and not affiliated with any of them.
+- **Sources:** Legislation and Legal Opinion Commission (lloc.gov.bh), Ministry of Justice, Islamic Affairs and Waqf (moj.gov.bh), Social Insurance Organisation (sio.gov.bh), Labour Market Regulatory Authority (lmra.gov.bh), National Institution for Human Rights (nihr.org.bh), Embassy of India in Bahrain (eoibahrain.gov.in); press reports from News of Bahrain and Gulf News. This project is independent and not affiliated with any of them.
 
 Created by Eng. Saeed Serwan Abdulsattar for Bahraini lawyers using AI.

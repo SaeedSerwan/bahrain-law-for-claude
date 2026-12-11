@@ -40,6 +40,8 @@ Run from this skill's folder (`python` or `python3`):
 - Follow the mandatory contents the law sets (e.g. statement of claim: art. 23 Civil and Commercial Procedures Law L1271; employment contract: arts. 19–20 Labour Law K3612; lease: art. 3 and 6(c) Leasing Law K2714).
 - Mark every unknown with brackets: [اسم الموكل]، [رقم الدعوى]، [التاريخ]. Never invent names, CPR numbers, case numbers, amounts or dates.
 - Official forms (Ministry of Justice, Social Insurance Organisation) are in `forms/`: tell the user which form applies rather than recreating it.
+- **Use the real document, not an imitation.** When an official form exists (`forms/moj`, `forms/sio`, `forms/lmra`, `forms/nihr`), fill that PDF itself: its fillable fields if it has them, otherwise write onto the printed form at the labels. Never redraw an official form as a new document. When asked for a contract, start from a real Bahraini instrument if the library has one (`forms/lmra` tripartite domestic-worker contract; `contracts/` employment specimens issued by the Embassy of India in Bahrain), and say which.
+- **Real award ranges.** `data/precedents/labour-court-reports.md` lists real Bahraini labour rulings as reported in the press (court, salary, service, amounts awarded, source link). Use them to tell a client what courts have actually awarded in similar cases, always labelled as press reports, never as citable precedent, and re-check every article they mention with `article`.
 - End drafts with: «مسودة للاستئناس – تخضع لمراجعة محامٍ مرخّص في مملكة البحرين».
 
 ## Confidentiality
