@@ -22,6 +22,8 @@ An open library of **Bahraini legislation in Arabic**, official forms, Arabic le
 | `forms/sio/` | Social Insurance Organisation application forms |
 | `forms/lmra/` | Labour Market Regulatory Authority: the official tripartite recruitment contract for domestic workers (Arabic and English) |
 | `forms/nihr/` | National Institution for Human Rights: complaint form with fillable fields |
+| `decisions/` | Ministry of Labour decisions as published in the Official Gazette: 22/2013 (mandatory employment-contract data), 12/2013 (reporting work injuries, with forms), 4/2014 (construction-site safety) |
+| `forms/tenderboard/` | Tender Board guide for suppliers and contractors (Arabic) |
 | `contracts/` | Real Bahrain employment-agreement specimens issued by the Embassy of India in Bahrain |
 | `docs/` | The download page (GitHub Pages) |
 
@@ -34,11 +36,12 @@ An open library of **Bahraini legislation in Arabic**, official forms, Arabic le
 | **Constitution, memorandum, Charter** | Searchable text plus the official PDF editions. | The Constitution sits above every law; it matters for rights, the courts and constitutional challenges. |
 | **Skill rules** (`SKILL.md`) | Bahrain only; the Arabic text is authoritative; cite type, number, year and article; check amendments; say so when no text is found; brackets instead of invented facts; confidentiality reminder. | Having the laws is not enough: the rules make Claude use them the way a careful Bahraini lawyer would. |
 | **Templates** | Statement of claim, notice to pay, lease, employment contract, power of attorney, in Arabic, each quoting the articles it follows. | Lawyers need ready papers that meet the law's mandatory contents (e.g. art. 23 Procedure Law; arts. 19–20 Labour Law; art. 3 Leasing Law). |
-| **Official forms** | 11 Ministry of Justice forms and guides; 28 Social Insurance Organisation forms; the LMRA domestic-worker contract; the NIHR complaint form (fillable). 41 in all. | Where the government already provides a form, Claude fills that form instead of inventing one. |
+| **Official forms** | 21 Ministry of Justice forms and guides (including step-by-step e-filing guides for 8 types of claim); 28 Social Insurance Organisation forms; the LMRA domestic-worker contract; the NIHR complaint form (fillable); the Tender Board suppliers' guide. 52 in all. |
+| **Ministerial decisions** | 3 Ministry of Labour decisions from the Official Gazette; Decision 22/2013 is also transcribed as searchable text. | Mandatory contract contents are not all in the law itself. | Where the government already provides a form, Claude fills that form instead of inventing one. |
 | **Real contracts** | 2 employment-agreement specimens published by the Embassy of India in Bahrain, plus the LMRA tripartite contract. | Contracts start from documents actually used in Bahrain. |
 | **Court awards** | 7 Bahraini labour rulings as reported in the press, 2021–2026: court, salary, service, amounts awarded, link (`skills/bahrain-law/data/precedents/`). | Lets Claude tell a client what courts have actually awarded, clearly labelled as press reports. |
 
-**Not yet included:** ministerial decisions and executive regulations, royal orders, the full text of Court of Cassation and Constitutional Court judgments (only press reports of labour rulings are included). Contributions welcome.
+**Not yet included:** most ministerial decisions and executive regulations, royal orders, the full text of Court of Cassation and Constitutional Court judgments (only press reports of labour rulings are included). Contributions welcome.
 
 ## Use it
 
